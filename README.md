@@ -15,7 +15,7 @@
 
 ### 🛠️ Lo que hago (Con pruebas y en producción)
 
-* 🌐 **Desarrollo Web & Calidad:** Autor y mantenedor de **[lidoconsa.es](https://www.lidoconsa.es)** (en producción desde `[Mes/Año de publicación]`). Compilación estática en **Astro** y **TypeScript (`strict`)**, suite E2E con unas **184 aserciones** mediante `node:test`, accesibilidad **WCAG 2.1 AA** y cabeceras HTTP estrictas (**CSP / HSTS**). *(Ver arquitectura en [lidoconsa-showcase](https://github.com/aleortegadev/lidoconsa-showcase))*.
+* 🌐 **Desarrollo Web & Calidad:** Autor y mantenedor de **[lidoconsa.es](https://www.lidoconsa.es)** (en producción desde `Junio/2026`). Compilación estática en **Astro** y **TypeScript (`strict`)**, suite E2E con unas **184 aserciones** mediante `node:test`, accesibilidad **WCAG 2.1 AA** y cabeceras HTTP estrictas (**CSP / HSTS**). *(Ver arquitectura en [lidoconsa-showcase](https://github.com/aleortegadev/lidoconsa-showcase))*.
 * ☕ **Backend & Datos:** Programación orientada a objetos y arquitectura por capas en **Java** (**Kotlin** en formación), modelado relacional en **SQL** y validación de esquemas **XML / XSD**.
 * 🔌 **Sistemas & Redes (Base SMR):** Despliegue de servidores **NAS** en red local (copias de seguridad y permisos) y configuración de entornos de trabajo.
 
