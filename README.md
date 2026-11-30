@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TU_ENLACE_DE_LINKEDIN)
 [![Web en producción](https://img.shields.io/badge/Lidoconsa.es-102B4B?style=for-the-badge&logo=vercel&logoColor=white)](https://www.lidoconsa.es)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aleortegadev@gmail.com)
 
 </div>
 
