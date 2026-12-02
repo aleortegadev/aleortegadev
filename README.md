@@ -56,7 +56,7 @@ Autor y mantenedor de [lidoconsa.es](https://www.lidoconsa.es), el sitio web de 
 
 ### 🐧 Base en sistemas
 
-Titulado en SMR: **Linux** (uso diario), **Docker**, Windows Server, virtualización y servicios en red (Apache, DNS, DHCP, SSH). Sé qué ocurre con mi código cuando sale del editor.
+Titulado en SMR: **Linux** (uso diario, Arch / Omarchy), **Docker**, Windows Server, virtualización y servicios en red (Apache, DNS, DHCP, SSH). Sé qué ocurre con mi código cuando sale del editor.
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
