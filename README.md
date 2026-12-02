@@ -44,7 +44,7 @@ Autor y mantenedor de [lidoconsa.es](https://www.lidoconsa.es), el sitio web de 
 * **Arquitectura:** sitio estático (SSG) en **Astro** y **TypeScript (`strict`)**.
 * **Pruebas:** suite E2E con **+180 aserciones** mediante `node:test`.
 * **Calidad:** accesibilidad **WCAG 2.1 AA**, SEO técnico (**JSON-LD / Schema.org**) y optimización de rendimiento.
-* **Seguridad y despliegue:** cabeceras HTTP estrictas (**CSP / HSTS**) en Vercel.
+* **Seguridad y despliegue:** cabeceras de seguridad HTTP (CSP con hashes SHA-256, HSTS) en Vercel.
 
 *(Ver arquitectura en [lidoconsa-showcase](https://github.com/aleortegadev/lidoconsa-showcase)).*
 
